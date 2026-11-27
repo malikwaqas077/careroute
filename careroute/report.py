@@ -81,7 +81,7 @@ def _colors(n):
     return [cmap(i % 20) for i in range(n)]
 
 
-def plot_map(inst, sol, path, title=""):
+def plot_map(inst, sol, path=None, title=""):
     fig, ax = plt.subplots(figsize=(9, 7))
     cols = _colors(inst.C)
     for k, r in enumerate(sol.routes):
@@ -102,11 +102,13 @@ def plot_map(inst, sol, path, title=""):
     ax.set_title(title or "Carer routes (squares = carer homes, x = unassigned)")
     ax.set_aspect(1 / math.cos(math.radians(56.1)))
     fig.tight_layout()
-    fig.savefig(path, dpi=140)
+    if path:
+        fig.savefig(path, dpi=140)
     plt.close(fig)
+    return fig
 
 
-def plot_gantt(inst, cfg, sol, path, title=""):
+def plot_gantt(inst, cfg, sol, path=None, title=""):
     comp = compile_prgs(inst, cfg)
     T = inst.travel
     used = [k for k, r in enumerate(sol.routes) if r]
@@ -133,11 +135,13 @@ def plot_gantt(inst, cfg, sol, path, title=""):
     ax.set_xlim(400, 1340)
     ax.set_title(title or "Daily rota (blue = care visit, orange = travel/wait, grey = shift)")
     fig.tight_layout()
-    fig.savefig(path, dpi=140)
+    if path:
+        fig.savefig(path, dpi=140)
     plt.close(fig)
+    return fig
 
 
-def plot_tradeoff(points, path):
+def plot_tradeoff(points, path=None):
     """points: list of dicts with weight, travel_minutes, familiar_carer_pct."""
     fig, ax = plt.subplots(figsize=(7, 5))
     xs = [p["travel_minutes"] for p in points]
@@ -151,5 +155,7 @@ def plot_tradeoff(points, path):
     ax.set_title("Trade-off: continuity of care vs travel")
     ax.grid(alpha=0.3)
     fig.tight_layout()
-    fig.savefig(path, dpi=140)
+    if path:
+        fig.savefig(path, dpi=140)
     plt.close(fig)
+    return fig

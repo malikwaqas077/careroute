@@ -1,0 +1,212 @@
+{
+  "configs": {
+    "travel_only": {
+      "visits": 150,
+      "assigned": 149,
+      "unassigned": 1,
+      "carers_used": 23,
+      "care_minutes": 5160,
+      "travel_minutes": 1680,
+      "waiting_minutes": 2093,
+      "late_minutes": 0,
+      "overtime_minutes": 0,
+      "care_share_of_paid_time_pct": 57.8,
+      "familiar_carer_pct": 8.7,
+      "objective": 2679.8
+    },
+    "default": {
+      "visits": 150,
+      "assigned": 149,
+      "unassigned": 1,
+      "carers_used": 24,
+      "care_minutes": 5160,
+      "travel_minutes": 1871,
+      "waiting_minutes": 349,
+      "late_minutes": 0,
+      "overtime_minutes": 0,
+      "care_share_of_paid_time_pct": 69.9,
+      "familiar_carer_pct": 23.5,
+      "objective": 4081.2
+    },
+    "fair_and_familiar": {
+      "visits": 150,
+      "assigned": 149,
+      "unassigned": 1,
+      "carers_used": 24,
+      "care_minutes": 5160,
+      "travel_minutes": 2349,
+      "waiting_minutes": 419,
+      "late_minutes": 0,
+      "overtime_minutes": 0,
+      "care_share_of_paid_time_pct": 65.1,
+      "familiar_carer_pct": 49.0,
+      "objective": 5423.5
+    }
+  },
+  "validation": [
+    {
+      "instance": "morning-8v-2c-s0",
+      "MILP obj": "205.4",
+      "MILP bound": "205.4",
+      "MILP s": "0.0",
+      "ALNS 1 run": "205.4 (-0.00%)",
+      "ALNS s": "0.14",
+      "ALNS best of 4": "205.4 (-0.00%)"
+    },
+    {
+      "instance": "morning-10v-3c-s1",
+      "MILP obj": "210.6",
+      "MILP bound": "210.6",
+      "MILP s": "0.0",
+      "ALNS 1 run": "210.6 (+0.00%)",
+      "ALNS s": "0.17",
+      "ALNS best of 4": "210.6 (+0.00%)"
+    },
+    {
+      "instance": "morning-12v-3c-s2",
+      "MILP obj": "330.4",
+      "MILP bound": "330.4",
+      "MILP s": "0.0",
+      "ALNS 1 run": "330.4 (+0.00%)",
+      "ALNS s": "0.17",
+      "ALNS best of 4": "330.4 (+0.00%)"
+    },
+    {
+      "instance": "morning-14v-4c-s3",
+      "MILP obj": "286.4",
+      "MILP bound": "286.4",
+      "MILP s": "0.1",
+      "ALNS 1 run": "294.1 (+2.69%)",
+      "ALNS s": "0.19",
+      "ALNS best of 4": "294.1 (+2.69%)"
+    },
+    {
+      "instance": "morning-16v-4c-s4",
+      "MILP obj": "484.8",
+      "MILP bound": "484.8",
+      "MILP s": "1.4",
+      "ALNS 1 run": "484.8 (-0.00%)",
+      "ALNS s": "0.20",
+      "ALNS best of 4": "484.8 (-0.00%)"
+    },
+    {
+      "instance": "morning-20v-5c-s5",
+      "MILP obj": "435.3",
+      "MILP bound": "435.3",
+      "MILP s": "10.5",
+      "ALNS 1 run": "440.8 (+1.26%)",
+      "ALNS s": "0.23",
+      "ALNS best of 4": "435.3 (-0.00%)"
+    },
+    {
+      "instance": "morning-24v-6c-s6",
+      "MILP obj": "537.9",
+      "MILP bound": "537.9",
+      "MILP s": "9.4",
+      "ALNS 1 run": "540.3 (+0.45%)",
+      "ALNS s": "0.29",
+      "ALNS best of 4": "537.9 (+0.00%)"
+    },
+    {
+      "instance": "morning-28v-7c-s7",
+      "MILP obj": "619.2",
+      "MILP bound": "619.2",
+      "MILP s": "79.0",
+      "ALNS 1 run": "619.2 (+0.00%)",
+      "ALNS s": "0.32",
+      "ALNS best of 4": "619.2 (+0.00%)"
+    }
+  ],
+  "tradeoff": [
+    {
+      "weight": 0.0,
+      "travel_minutes": 1808.0,
+      "familiar_carer_pct": 10.7,
+      "unassigned": 1.0,
+      "waiting_minutes": 386.0
+    },
+    {
+      "weight": 2.0,
+      "travel_minutes": 1834.0,
+      "familiar_carer_pct": 16.1,
+      "unassigned": 1.0,
+      "waiting_minutes": 326.0
+    },
+    {
+      "weight": 5.0,
+      "travel_minutes": 1883.0,
+      "familiar_carer_pct": 17.4,
+      "unassigned": 1.0,
+      "waiting_minutes": 352.0
+    },
+    {
+      "weight": 10.0,
+      "travel_minutes": 1841.0,
+      "familiar_carer_pct": 19.6,
+      "unassigned": 2.0,
+      "waiting_minutes": 359.0
+    },
+    {
+      "weight": 20.0,
+      "travel_minutes": 2183.0,
+      "familiar_carer_pct": 38.9,
+      "unassigned": 1.0,
+      "waiting_minutes": 369.0
+    },
+    {
+      "weight": 40.0,
+      "travel_minutes": 2455.0,
+      "familiar_carer_pct": 48.0,
+      "unassigned": 2.0,
+      "waiting_minutes": 512.0
+    },
+    {
+      "weight": 80.0,
+      "travel_minutes": 2573.0,
+      "familiar_carer_pct": 56.1,
+      "unassigned": 2.0,
+      "waiting_minutes": 820.0
+    }
+  ],
+  "bench": [
+    {
+      "benchmark": "best-insertion x20k (python)",
+      "seconds": "0.314"
+    },
+    {
+      "benchmark": "best-insertion x20k (cpp)",
+      "seconds": "0.083"
+    },
+    {
+      "benchmark": "kernel speed-up (C++ vs Python)",
+      "seconds": "3.8x"
+    },
+    {
+      "benchmark": "ALNS iterations/s (python)",
+      "seconds": "107 it/s"
+    },
+    {
+      "benchmark": "ALNS iterations/s (cpp)",
+      "seconds": "262 it/s"
+    },
+    {
+      "benchmark": "end-to-end ALNS speed-up",
+      "seconds": "2.5x"
+    },
+    {
+      "benchmark": "4 ALNS runs sequential",
+      "seconds": "8.0"
+    },
+    {
+      "benchmark": "4 ALNS runs on 4 processes (4 cores)",
+      "seconds": "2.3 (3.5x)"
+    }
+  ],
+  "validation_summary": {
+    "instances": 8,
+    "best_of_4_optimal": 7,
+    "worst_gap_pct": 2.69,
+    "max_alns_s": 0.32,
+    "max_milp_s": 79.0
+  }
+}

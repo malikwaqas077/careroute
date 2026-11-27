@@ -1,6 +1,6 @@
 # CareRoute
 
-**Home-care routing and scheduling with switchable planning rules.**
+**Home-care routing and scheduling with switchable planning rules.** Walkthrough video: [docs/CareRoute_Demo_Waqas_Ahmad.mp4](docs/CareRoute_Demo_Waqas_Ahmad.mp4) · dashboard: `streamlit run app.py`
 A self-initiated demo built for the University of Edinburgh × Oran Homecare KTP
 (Home Healthcare Optimisation Engineer). All data is synthetic: the clients,
 carers and addresses are invented and placed around Kirkcaldy and Fife.

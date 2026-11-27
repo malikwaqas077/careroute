@@ -1,0 +1,6 @@
+file,row,id,reason
+visits.csv,152,V900,invalid time '25:10'
+visits.csv,153,V901,window_end before window_start
+visits.csv,154,V902,"location (0.0, 0.0) outside service area / not geocoded"
+visits.csv,155,V903,unknown skill code(s) ['hoist_double']
+visits.csv,156,V042,missing or duplicate visit_id

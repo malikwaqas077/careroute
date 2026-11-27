@@ -1,0 +1,8 @@
+{
+  "_comment": "Baseline: only legal/safety rules; no continuity, waiting or fairness goals.",
+  "prgs": {
+    "continuity_of_care": {"enabled": false},
+    "paid_waiting":       {"enabled": false},
+    "workload_balance":   {"enabled": false}
+  }
+}

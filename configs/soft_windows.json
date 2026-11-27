@@ -1,0 +1,6 @@
+{
+  "_comment": "Allow late starts at 5 per minute instead of leaving visits unfilled (short-staffed day).",
+  "prgs": {
+    "time_windows": {"enabled": true, "hard": false, "weight": 5}
+  }
+}

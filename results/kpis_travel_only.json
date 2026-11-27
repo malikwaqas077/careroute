@@ -1,0 +1,58 @@
+{
+  "kpis": {
+    "visits": 150,
+    "assigned": 149,
+    "unassigned": 1,
+    "carers_used": 23,
+    "care_minutes": 5160,
+    "travel_minutes": 1680,
+    "waiting_minutes": 2093,
+    "late_minutes": 0,
+    "overtime_minutes": 0,
+    "care_share_of_paid_time_pct": 57.8,
+    "familiar_carer_pct": 8.7,
+    "objective": 2679.8
+  },
+  "unassigned": [
+    {
+      "visit": "V056",
+      "client": "CL025",
+      "window": "07:15-08:45",
+      "duration": 60,
+      "skills": "dementia;medication",
+      "gender_pref": "-",
+      "reason": "capacity: qualified carers on shift (C01, C03, C13, C17, C19, C23) are fully booked at that time"
+    }
+  ],
+  "op_weights": {
+    "destroy:random": 8.08,
+    "destroy:worst": 3.38,
+    "destroy:related": 5.0,
+    "destroy:client": 11.47,
+    "destroy:route": 6.52,
+    "repair:greedy": 3.8,
+    "repair:regret2": 9.19
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "cost": 2679.7999999999997,
+      "seconds": 10.969535331998486
+    },
+    {
+      "seed": 1,
+      "cost": 2759.2,
+      "seconds": 10.279263789998367
+    },
+    {
+      "seed": 2,
+      "cost": 2751.5,
+      "seconds": 10.46479548100615
+    },
+    {
+      "seed": 3,
+      "cost": 2719.3,
+      "seconds": 10.259802196000237
+    }
+  ]
+}

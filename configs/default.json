@@ -1,0 +1,12 @@
+{
+  "objective": {"travel_weight": 1.0, "unassigned_penalty": 1000},
+  "prgs": {
+    "time_windows":       {"enabled": true,  "hard": true},
+    "shift_hours":        {"enabled": true,  "hard": true},
+    "skills":             {"enabled": true,  "hard": true},
+    "gender_preference":  {"enabled": true,  "hard": true},
+    "continuity_of_care": {"enabled": true,  "hard": false, "weight": 10},
+    "paid_waiting":       {"enabled": true,  "weight": 0.2},
+    "workload_balance":   {"enabled": false, "weight": 0.5}
+  }
+}

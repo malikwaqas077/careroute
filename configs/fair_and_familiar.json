@@ -1,0 +1,7 @@
+{
+  "_comment": "Stronger continuity and an even workload across carers.",
+  "prgs": {
+    "continuity_of_care": {"enabled": true, "hard": false, "weight": 25},
+    "workload_balance":   {"enabled": true, "weight": 1.0}
+  }
+}
